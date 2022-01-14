@@ -1,5 +1,22 @@
 # tips
 
+Assume that the structure of the directories is as follows;
+
+```
+proj(this repo)
+├── books(prepare separately)
+│   ├── ex001.xlsm
+│   ├── ex002.xlsm
+├── scripts
+├── src(other repo)
+│   ├── ex001/Module1.bas
+│   ├── ex002/Module1.bas
+├── templates
+└── vbac
+```
+
+[knknkn1162/vba100_knock](https://github.com/knknkn1162/vba100_knock) repository is the example of `src`.
+
 # single xlsm file
 
 You can automate excel macro by `make <action> XLSM=<xlsm basename>`;
