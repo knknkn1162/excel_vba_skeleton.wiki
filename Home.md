@@ -64,9 +64,9 @@ make push XLSM=ex001 COMMIT_MSG="modify"
 
 ```sh
 # 1. record macro (in excel Application)
-# 2. save
+# 2. save xlsm file
 # 3. export it
-make XLSM=ex001
+make export XLSM=ex001
 # 4. use editor as you like!
 ```
 
