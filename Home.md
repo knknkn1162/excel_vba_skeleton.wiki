@@ -13,7 +13,7 @@ make import run XLSM=ex001
 # 3. use VBEditor as debugger (and goto #2)
 ```
 
-## start vba code from template
+## start vba code editing from template
 
 ```sh
 # 1. edit ./template/template.bas
