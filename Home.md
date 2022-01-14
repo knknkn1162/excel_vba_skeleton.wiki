@@ -44,7 +44,14 @@ make run XLSM=ex001
 make run XLSM=ex001 ENTRYPOINT=test
 ```
 
-## git commit/push
+## capture worksheet as image before and after run macro
+
+```sh
+# export as pdf and convert pdf -> png.
+make run XLSM=ex001 CAP_DIR=img
+```
+
+## git commit/push modified/created code
 
 ```sh
 # modify or create your vba code(commit msg is "implement macro in ex001.xlsm")
